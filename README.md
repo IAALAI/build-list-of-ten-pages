@@ -4,4 +4,4 @@
 
 once click can change ten pages.support prev and next
 
-![preview image](./thumbnail.png)
+![preview image](./.metadata/thumbnail.png)
